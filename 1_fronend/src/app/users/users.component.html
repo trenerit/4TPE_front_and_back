@@ -19,7 +19,7 @@
           <td>{{user.name}}</td>
           <td>{{user.login}}</td>
           <td>@if(!user.admin) {nie} @else {tak}</td>
-          <td><button >Szczegóły</button></td>
+          <td><button [routerLink]="['/users', user.id]">Szczegóły</button></td>
         </tr>
     }
   </tbody>
