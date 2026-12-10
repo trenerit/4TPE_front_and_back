@@ -9,6 +9,7 @@
       <th scope="col">Name</th>
       <th scope="col">Login</th>
       <th scope="col">Czy admin?</th>
+      <th scope="col">Akcja</th>
     </tr>
   </thead>
   <tbody>
@@ -18,6 +19,7 @@
           <td>{{user.name}}</td>
           <td>{{user.login}}</td>
           <td>@if(!user.admin) {nie} @else {tak}</td>
+          <td><button >Szczegóły</button></td>
         </tr>
     }
   </tbody>

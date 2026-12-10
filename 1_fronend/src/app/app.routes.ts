@@ -6,6 +6,7 @@ import { StudentsComponent } from './students/students.component';
 import { StudentComponent } from './student/student.component';
 import { SerwisComponent } from './serwis/serwis.component';
 import { UsersComponent } from './users/users.component';
+import { UsersDetailsComponent } from './users-details/users-details.component';
 
 export const routes: Routes = [
     {path: '', pathMatch: 'full', redirectTo: 'start'},
@@ -16,5 +17,6 @@ export const routes: Routes = [
     {path: 'student/:id', component: StudentComponent},
     {path: 'serwis', component: SerwisComponent},
     {path: 'users', component: UsersComponent},
+    {path: 'users/:id', component: UsersDetailsComponent},
 
 ];
